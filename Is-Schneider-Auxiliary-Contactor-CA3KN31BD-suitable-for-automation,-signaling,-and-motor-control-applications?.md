@@ -1,0 +1,1 @@
+Yes, Schneider Auxiliary Contactor CA3KN31BD is designed for use in automation panels, signaling circuits, motor starters, and interlocking functions. You can confirm compatibility using ElectriHub's control circuit filters.
